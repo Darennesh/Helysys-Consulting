@@ -1,0 +1,70 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+
+const description =
+	'Meet HELYSYS Health Consultancy: pharmacist-led pharmacovigilance, regulatory, medicines-safety and research expertise grounded in East Africa.';
+const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+	? import.meta.env.BASE_URL
+	: `${import.meta.env.BASE_URL}/`;
+---
+
+<SiteLayout title="About HELYSYS | Health Consultancy" description={description} headerTheme="light">
+	<main id="main">
+		<section class="about-intro" aria-labelledby="about-intro-title">
+			<div class="about-intro-main">
+				<p class="eyebrow">About HELYSYS <span aria-hidden="true">·</span> Kenya</p>
+				<h1 id="about-intro-title">Regional expertise.<br /><em>Practical delivery.</em></h1>
+			</div>
+			<div class="about-intro-note">
+				<span class="about-intro-index">01 / HELYSYS</span>
+				<p>We bridge regulatory requirements with real-world medicine safety across East Africa.</p>
+				<a class="inline-link" href={`${baseUrl}leadership/`}>Meet our founders <span aria-hidden="true">↗</span></a>
+			</div>
+			<span class="about-intro-orbit" aria-hidden="true">H</span>
+		</section>
+
+		<section class="section about-section about-story">
+			<div class="section-label">
+				<span>01</span>
+				<p>Who we are</p>
+			</div>
+			<div class="about-copy">
+				<p class="eyebrow">Patient safety and public health</p>
+				<h2>Expertise built around <em>safer medicines.</em></h2>
+				<div class="about-body">
+					<p>
+						HELYSYS Health Consultancy is a pharmacist-led, patient safety and public health consultancy founded by two experienced pharmaceutical and public health professionals.
+					</p>
+					<p>
+						We bring together expertise in pharmacovigilance, regulatory compliance, clinical practice and research implementation to help organisations meet obligations and strengthen patient safety.
+					</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="section differentiator-section">
+			<div class="section-label">
+				<span>02</span>
+				<p>Why HELYSYS</p>
+			</div>
+			<div class="differentiator-content">
+				<h2>Senior expertise.<br /><em>Grounded in practice.</em></h2>
+				<p>
+					We combine senior-level pharmacovigilance and regulatory expertise with practical clinical and research implementation experience.
+				</p>
+				<ul>
+					<li>East African regulatory and pharmacovigilance landscape expertise</li>
+					<li>Direct multinational pharmaceutical safety leadership</li>
+					<li>End-to-end perspective from regulation to clinical practice</li>
+					<li>Flexible support: dedicated, project-based or strategic</li>
+				</ul>
+			</div>
+		</section>
+
+		<section class="about-cta">
+			<p class="eyebrow">The people behind the work</p>
+			<h2>Experience with<br /><em>a personal commitment.</em></h2>
+			<a class="button button-primary" href={`${baseUrl}leadership/`}>Meet our founders <span aria-hidden="true">↗</span></a>
+		</section>
+	</main>
+</SiteLayout>

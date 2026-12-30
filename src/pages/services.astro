@@ -1,0 +1,87 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+
+const description =
+	'Explore HELYSYS services in pharmacovigilance, regulatory compliance, medicines safety, clinical programmes, research and clinical trials.';
+const services = [
+	{
+		number: '01',
+		title: 'Pharmacovigilance & Regulatory Compliance',
+		description:
+			'Local pharmacovigilance support for pharmaceutical companies, manufacturers, distributors and healthcare organisations, tailored to applicable national requirements.',
+		items: [
+			'Local support, including Qualified Person Responsible for Pharmacovigilance (QPPV)-level services where applicable',
+			'Pharmacovigilance system set-up and maintenance',
+			'Pharmacovigilance System Master Files (PSMFs) and safety procedures',
+			'Adverse event collection, assessment, reporting and regulatory submissions',
+			'Audits, compliance assessments and inspection readiness',
+			'Clinical-trial and post-marketing safety oversight',
+		],
+	},
+	{
+		number: '02',
+		title: 'Clinical Programmes & Medicines Safety',
+		description:
+			'Practical support to improve medicine use and strengthen patient-safety systems across healthcare settings.',
+		items: [
+			'Medication-stewardship programme design and implementation',
+			'Adverse drug reaction (ADR) reporting from facility to national level',
+			'Patient- and medication-safety training for healthcare professionals',
+			'Institutional medicines-safety policies and procedures',
+		],
+	},
+	{
+		number: '03',
+		title: 'Research & Clinical Trials',
+		description:
+			'Technical support for research institutions, pharmaceutical companies, clinical-trial sponsors and health programmes.',
+		items: [
+			'Clinical-trial safety and pharmacovigilance support',
+			'Good Clinical Practice (GCP) and research-compliance support',
+			'Research implementation and site readiness',
+			'Safety monitoring and reporting',
+			'Training in pharmacovigilance, clinical research and medicines safety',
+		],
+	},
+];
+---
+
+<SiteLayout title="Services | HELYSYS Health Consultancy" description={description} headerTheme="light">
+	<main id="main">
+		<section class="services-intro" aria-labelledby="services-intro-title">
+			<div class="services-intro-top">
+				<p class="eyebrow">Our services</p>
+				<span>HELYSYS / CAPABILITIES 01—03</span>
+			</div>
+			<h1 id="services-intro-title">Safer systems.<br /><em>Built on expertise.</em></h1>
+			<div class="services-intro-bottom">
+				<span>01 — 03</span>
+				<p>Connected support for medicines safety, from regulatory obligations to practical implementation.</p>
+			</div>
+		</section>
+
+		<section class="section services-section services-detail-page">
+			<div class="section-heading">
+				<div class="section-label">
+					<span>01</span>
+					<p>What we do</p>
+				</div>
+				<h2>Turning requirements<br />into <em>everyday practice.</em></h2>
+			</div>
+			<div class="service-list">
+				{services.map((service) => (
+					<article class="service-card">
+						<div class="service-number">{service.number}</div>
+						<div class="service-main">
+							<h3>{service.title}</h3>
+							<p>{service.description}</p>
+						</div>
+						<ul class="service-details">
+							{service.items.map((item) => <li>{item}</li>)}
+						</ul>
+					</article>
+				))}
+			</div>
+		</section>
+	</main>
+</SiteLayout>

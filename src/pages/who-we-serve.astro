@@ -1,0 +1,55 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+
+const description =
+	'Learn who HELYSYS serves across the medicines, healthcare, research and public-health ecosystem in East Africa.';
+const audiences = [
+	{ title: 'Pharmaceutical & biotechnology', text: 'Outsourced pharmacovigilance, local representation and compliance support.' },
+	{ title: 'Contract research organisations & trial sponsors', text: 'Local clinical-trial safety oversight and regulatory support.' },
+	{ title: 'Manufacturers & distributors', text: 'Pharmacovigilance systems, documentation and operational readiness.' },
+	{ title: 'Hospitals & health networks', text: 'Medicines-safety systems and adverse drug reaction reporting structures.' },
+	{ title: 'Government agencies', text: 'Technical assistance and medicines-safety strengthening.' },
+	{ title: 'NGOs & development partners', text: 'Public-health programmes involving medicines and vaccines.' },
+];
+---
+
+<SiteLayout title="Who We Serve | HELYSYS Health Consultancy" description={description}>
+	<main id="main">
+		<section class="audience-intro" aria-labelledby="audience-intro-title">
+			<div class="audience-intro-top">
+				<p class="eyebrow light">Who we serve</p>
+				<span>KENYA · EAST AFRICA</span>
+			</div>
+			<div class="audience-intro-main">
+				<h1 id="audience-intro-title">Partners across<br /><em>the health ecosystem.</em></h1>
+				<p>We work with organisations responsible for the safe use, oversight and study of medicines.</p>
+			</div>
+			<div class="audience-intro-rule"><span>PHARMA</span><i></i><span>CARE</span><i></i><span>RESEARCH</span></div>
+		</section>
+
+		<section class="section audience-section audience-page audience-page-list">
+			<div class="section-label">
+				<span>01</span>
+				<p>Our partners</p>
+			</div>
+			<div class="audience-heading">
+				<p class="eyebrow">Built for complex health environments</p>
+				<h2>Support shaped around your role and responsibilities.</h2>
+			</div>
+			<div class="audience-grid">
+				{audiences.map((audience, index) => (
+					<article class="audience-card">
+						<span>{String(index + 1).padStart(2, '0')}</span>
+						<h3>{audience.title}</h3>
+						<p>{audience.text}</p>
+					</article>
+				))}
+			</div>
+			<div class="region-note">
+				<p>Geographic focus</p>
+				<strong>East Africa</strong>
+				<span>with reach across the wider African region</span>
+			</div>
+		</section>
+	</main>
+</SiteLayout>

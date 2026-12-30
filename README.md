@@ -23,9 +23,24 @@ npm run dev
 
 | Command | Action |
 | --- | --- |
-| `npm run dev` | Start the local development server at `localhost:4321` |
+| `npm run dev` | Start the local server at `http://localhost:4321/Helysys-Consulting/` |
 | `npm run build` | Build the production site into `dist/` |
 | `npm run preview` | Preview the production build locally |
+
+## Pages
+
+The site uses a concise homepage with separate pages for detailed information:
+
+- `/` — Home
+- `/about/` — About HELYSYS
+- `/leadership/` — Founder profiles and experience
+- `/services/` — Service descriptions
+- `/who-we-serve/` — Client and partner audiences
+- `/how-we-work/` — HELYSYS's working approach
+- `/contact/` — Contact details and enquiry form
+
+The shared layout provides navigation, page metadata and the site footer. On
+GitHub Pages, these routes are published under `/Helysys-Consulting/`.
 
 ## Enquiry form
 

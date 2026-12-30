@@ -1,0 +1,63 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+
+const description =
+	'See how HELYSYS approaches pharmacovigilance, regulatory compliance and medicines-safety work with a practical, connected process.';
+const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+	? import.meta.env.BASE_URL
+	: `${import.meta.env.BASE_URL}/`;
+---
+
+<SiteLayout title="How We Work | HELYSYS Health Consultancy" description={description} headerTheme="light">
+	<main id="main">
+		<section class="process-intro" aria-labelledby="process-intro-title">
+			<div class="process-intro-copy">
+				<p class="eyebrow">How we work</p>
+				<h1 id="process-intro-title">A connected approach.<br /><em>Grounded in practice.</em></h1>
+				<p class="process-intro-lead">We start with your context, clarify the requirements, and shape practical support around your organisation’s goals.</p>
+			</div>
+			<div class="process-wheel" aria-hidden="true">
+				<span>HELYSYS</span>
+				<strong>04</strong>
+				<span>STEPS · ONE PURPOSE</span>
+			</div>
+		</section>
+
+		<section class="section process-section process-page" aria-labelledby="process-heading">
+			<div class="section-label">
+				<span>01</span>
+				<p>Our approach</p>
+			</div>
+			<div class="process-content">
+				<p class="eyebrow">From first question to stronger systems</p>
+				<h2 id="process-heading">Expertise for every <em>step forward.</em></h2>
+				<div class="process-grid">
+					<article class="process-card">
+						<span>01</span>
+						<h3>Understand</h3>
+						<p>Start with your organisation, context and medicines-safety needs.</p>
+					</article>
+					<article class="process-card">
+						<span>02</span>
+						<h3>Assess</h3>
+						<p>Clarify applicable requirements, risks and practical priorities.</p>
+					</article>
+					<article class="process-card">
+						<span>03</span>
+						<h3>Strengthen</h3>
+						<p>Develop an approach suited to your systems, teams and goals.</p>
+					</article>
+					<article class="process-card">
+						<span>04</span>
+						<h3>Support</h3>
+						<p>Provide practical expertise through implementation and ongoing work.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+		<section class="process-cta">
+			<p>Have a challenge to work through?</p>
+			<a href={`${baseUrl}contact/`}>Start a conversation <span aria-hidden="true">↗</span></a>
+		</section>
+	</main>
+</SiteLayout>

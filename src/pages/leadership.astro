@@ -1,0 +1,60 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+
+const description =
+	'Explore the founder expertise behind HELYSYS, spanning pharmacovigilance, regulatory compliance, clinical pharmacy, public health and research implementation.';
+---
+
+<SiteLayout title="Founder Expertise | HELYSYS Health Consultancy" description={description}>
+	<main id="main">
+		<section class="leadership-intro" aria-labelledby="leadership-intro-title">
+			<div class="leadership-intro-main">
+				<p class="eyebrow light">The expertise behind HELYSYS</p>
+				<h1 id="leadership-intro-title">Expertise from<br /><em>our founders.</em></h1>
+			</div>
+			<div class="leadership-intro-aside">
+				<p>Pharmacovigilance leadership, clinical pharmacy, public health and research implementation—brought together by HELYSYS founders.</p>
+				<div class="leadership-intro-mark">
+					<strong>02</strong>
+					<span>founders<br />one shared purpose</span>
+				</div>
+			</div>
+			<span class="leadership-intro-ring" aria-hidden="true"></span>
+		</section>
+
+		<section class="section leadership-section leadership-profiles">
+			<div class="section-label">
+				<span>01</span>
+				<p>Founder expertise</p>
+			</div>
+			<div class="leader-grid">
+				<article class="leader-card">
+					<div class="leader-portrait expertise-safety" aria-hidden="true"></div>
+					<p class="leader-role">Founder expertise · Regional medicines-safety leadership</p>
+					<h2>Pharmacovigilance &amp; Regulatory Compliance</h2>
+					<p>
+						Experienced pharmacovigilance professional with senior regional pharmaceutical safety leadership and regulatory experience across East Africa.
+					</p>
+					<ul>
+						<li>Former Qualified Person Responsible for Pharmacovigilance (QPPV) for East Africa</li>
+						<li>Supported pharmacovigilance across approximately 20 countries</li>
+						<li>Experience across 30 clinical trials and studies</li>
+					</ul>
+				</article>
+				<article class="leader-card">
+					<div class="leader-portrait expertise-programmes" aria-hidden="true"></div>
+					<p class="leader-role">Founder expertise · Clinical pharmacy &amp; public health</p>
+					<h2>Research &amp; Programme Implementation</h2>
+					<p>
+						Clinical pharmacist and public health professional with over a decade of experience implementing clinical and public health programmes in low-resource settings.
+					</p>
+					<ul>
+						<li>Medication safety and institutional policy</li>
+						<li>Implementation science and health systems</li>
+						<li>Good Clinical Practice (GCP) and research implementation</li>
+					</ul>
+				</article>
+			</div>
+		</section>
+	</main>
+</SiteLayout>
